@@ -1,0 +1,214 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* --------common element-------- */
+a {
+    text-decoration: none;
+}
+
+li {
+    list-style: none;
+}
+
+ul {
+    list-style: none;
+    display: inline-block;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+main {
+    background-color: #100818;
+}
+
+/* ---common classs------- */
+.section-padding {
+    padding: 80px 0;
+}
+
+/* ----navbar-------- */
+header {
+    background-color: #100818;
+}
+.navbar {
+    position: fixed;
+    width: 100%;
+    z-index: 5000;
+}
+.navbar-toggler{
+    color: white;
+}
+.nav-item:hover{
+    background-color: #C7B40E;
+    border-end-start-radius: 10px;
+    border-end-end-radius: 10px;
+    transition: 1s;
+}
+.dropdown-menu li a {
+    color: #5730AE;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.btn-sign:hover {
+    box-shadow: 0 4px 30px rgba(222, 90, 251, 0.7);
+    color: #1E0741;
+    font-weight: 500;
+    background-color: #f457ff;
+}
+
+.btn-download {
+    background-color: #F4B400;
+    color: #5730AE;
+    font-weight: 500;
+    margin-right: 25px;
+}
+
+.btn-download:hover {
+    background-color: #4C1588;
+    color: #C7B40E;
+}
+/* ------------------card------------------ */
+.para{
+    margin-bottom: 30px;
+}
+.card{
+    background: none;
+    border: 1px solid #8D20F9;
+    padding: 0 35px;
+    color: white;
+    max-width: 417px;
+    width: 100%;
+    
+}
+.card figure{
+    max-width: 80px;
+    width: 100%;
+    margin: 0 auto;
+    height: 80px;
+}
+.step{
+    color: white;
+    margin-top: 30px;
+    text-align: center;
+    font-size: 20px;
+}
+.card span{
+    background-color: #8D20F9;
+    border-radius: 50px;
+    padding: 1px 10px;
+    font-size: 15px;
+}
+.title{
+    color: white;
+    text-align: center;
+    font-size: 30px;
+}
+.para1{
+    margin: 20px 0;
+}
+.para2{
+    color: white;
+    text-align: center;
+    max-width: 750px;
+    width: 100%;
+    margin: 40px auto;
+    
+}
+.btn-get {
+    padding: 10px 30px;
+    background-color: #8D20F9;
+    color: white;
+}
+
+.btn-get:hover {
+    box-shadow: 0 4px 30px rgba(251, 218, 100, 0.7);
+    color: white;
+}
+/* -------pricing---------- */
+.pricing {
+    background-color: #100818;
+}
+
+.pricing-content figure {
+    max-width: 60px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.link {
+    font-size: 40px;
+    color: white;
+    margin-top: 30px;
+}
+
+.pricing-content h2 {
+    color: #8D20F9;
+    margin-bottom: 23px;
+    margin-top: 35px;
+    font-size: 50px;
+}
+
+.pricing-content p {
+    margin-bottom: 50px;
+    color: white;
+}
+
+.btn-price {
+    background-image: linear-gradient(to right, #6600FF, #8D20F9);
+    margin-right: 24px;
+}
+
+.btn-price:hover {
+    background-image: linear-gradient(to left, #E770F1, #5D2792);
+    box-shadow: 5px 5px 5px #C7B40E;
+}
+
+/* --------footer---------- */
+footer {
+    background-color: #000000;
+
+}
+
+.first-footer figure {
+    max-width: 200px;
+    width: 100%;
+    margin-bottom: 50px;
+}
+
+.first-footer p {
+    margin-bottom: 60px;
+    max-width: 400px;
+    width: 100%;
+}
+
+.first-footer ul li a {
+    margin-right: 27px;
+    color: white;
+}
+
+
+
+.footer-heading {
+    color: #8D20F9;
+    margin-bottom: 40px;
+}
+
+.cmn-list li a {
+    color: white;
+}
+
+.cmn-list li {
+    margin-bottom: 10px;
+}
+
+.cmn-list li a:hover {
+    color: #C7B40E;
+}

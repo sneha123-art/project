@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    display: inline-block;
+    /* width: 100%; */
+    text-decoration: none;
+}
+
+.login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.login-content{
+    position: relative;
+    max-width: 500px;
+    width: 100%;
+    background-color: #242425;
+    border-radius: 30px;
+    padding: 20px 50px;
+    margin: 50px auto;
+}
+.login-content h1 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: white;
+    margin-top: 30px;
+    text-align: center;
+}
+
+.cmn-btn {
+    color: gray;
+    background-color: white;
+    border-radius: 50px;
+    padding: 10px 15px;
+    text-align: center;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.cmn-btn:hover{
+    color: gray;
+    border-radius: 50px;
+    border: 1px solid white;
+}
+.or {
+    text-align: center;
+    color: white;
+}
+
+.or::before {
+    position: absolute;
+    content: " ";
+    left: 0;
+    top: 30%;
+    width: 40%;
+    left: 20px;
+    height: 1px;
+    background: #8a8a8a;
+}
+
+form input {
+    width: 100%;
+    background: none;
+    border: 1px solid gray;
+    color: white;
+    border-radius: 8px;
+    padding: 10px 15px;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    
+}
+form i{
+    color: #8D20F9;
+}
+.error{
+    color: red;
+}
+.btn-ctn {
+    background-color: blueviolet;
+    color: white;
+    /* opacity: 0.6; */
+    width: 30%;
+    text-align: center;
+    padding: 8px 10px;
+    border-radius: 50px;
+}
+.btn-ctn:hover{
+    background-color: blueviolet;
+    color: white;
+    opacity: 0.6;
+    width: 30%;
+    text-align: center;
+    padding: 8px 10px;
+    border-radius: 50px;
+}
+.para {
+    color: white;
+    line-height: 40px;
+}
+
+.para a {
+    color: white;
+    font-weight: 600;
+}
+
+.para a:hover {
+    color: blueviolet;
+}
+
+.para1 {
+    color: white;
+    margin-bottom: 30px;
+}
+.login-content h1 span{
+    color: #8D20F9;
+}
+.close{
+    color: white;
+    position: absolute;
+    top: 10px;
+    right:10px;
+}

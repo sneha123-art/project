@@ -1,0 +1,392 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: #222224;
+    color: #fff;
+    text-transform: capitalize;
+}
+
+/* ------common element------- */
+ul {
+    list-style: none;
+}
+
+a {
+    display: inline-block;
+    text-decoration: none;
+}
+
+/* Sidebar */
+.logo figure {
+    max-width: 50px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.sidebar {
+    width: 80px;
+    background: #292B31;
+    display: flex;
+    flex-direction: column;
+    padding-top: 20px;
+}
+
+.menu {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.menu li {
+    padding: 12px;
+    text-align: center;
+    cursor: pointer;
+    color: #aaa;
+}
+
+.menu li a {
+    color: rgb(160, 159, 159);
+}
+
+.menu li:hover {
+    color: #7d14ae;
+}
+
+/* ----main--- */
+.workspace {
+    display: flex;
+    flex: 1;
+}
+.assets-panel {
+    width: 350px;
+    padding: 20px;
+}
+.assets-panel h2{
+    margin-bottom: 30px;
+}
+
+.buttons a {
+    color: white;
+    background-color: #8114E8;
+    padding: 10px 60px;
+    margin-right: 17px;
+    margin-bottom: 50px;
+    width: 100%;
+}
+
+.buttons a:hover {
+    border: 1px solid rgb(147, 143, 27);
+}
+
+.title span {
+    color: white;
+    font-weight: 600;
+}
+
+.hidden-bg {
+    display: none;
+}
+
+.hidden-gif {
+    display: none;
+}
+
+.edit-btn {
+    padding: 10px 18px;
+    background-color: #413154;
+    color: white;
+    border-radius: 10px;
+}
+
+.edit-btn:hover {
+    transform: rotate(360deg);
+    transition: 2s;
+}
+/* ---------upgrade pricing----------- */
+.pricing-content {
+    display: none;
+    background: rgba(9, 8, 8, 0.8);
+    padding: 10px 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+.pricing-content h1 {
+    color: white;
+    text-align: center;
+    margin-bottom: 30px;
+
+}
+.para {
+    text-align: center;
+    max-width: 700px;
+    width: 100%;
+    margin: 0 auto;
+    margin-bottom: 20px;
+}
+.card {
+    background: none;
+    color: white;
+    background-color: #242425;
+    padding: 20px 30px;
+    border-radius: 25px;
+    position: relative;
+}
+
+.card:hover {
+    border: 2px solid #4C1588;
+}
+
+.card ul li {
+    margin-bottom: 10px;
+}
+
+.price {
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.btn {
+    margin-bottom: 26px;
+}
+
+.btn-lite {
+    border: 1px solid white;
+    color: white;
+    width: 80%;
+    border-radius: 50px;
+    font-size: 20px;
+    font-weight: 500;
+}
+.btn-lite:hover{
+    border: 1px solid #8114E8;
+}
+
+.btn-pro {
+    color: white;
+    width: 80%;
+    border-radius: 30px;
+    font-size: 20px;
+    font-weight: 500;
+    background-image: linear-gradient(to left, #000000, #8D20F9);
+}
+
+.pro-special {
+    position: absolute;
+    background-image: linear-gradient(to left, #000000, #8D20F9);
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    top: 0;
+    right: 30px;
+
+}
+
+.pro-special i {
+    margin-right: 7px;
+}
+
+.pro-special p {
+    margin: 10px 25px;
+}
+.close {
+    color: white;
+    position: absolute;
+    top: 20px;
+    right: 40px;
+}
+/*------ Preview Area------ */
+.video-preview {
+    flex: 1;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: rgba(53, 53, 53, 0.5);
+}
+
+.topbar {
+    /* height: 50px; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    width: 100%;
+}
+
+.video-frame {
+    width: 640px;
+    height: 360px;
+    background: #00000000;
+    margin-bottom: 12px;
+    margin-top: 30px;
+}
+
+.preview-options {
+    display: flex;
+    gap: 10px;
+    background: #444;
+    border-radius: 5px;
+    padding: 10px 20px;
+    margin-top: 10px;
+}
+
+.preview-options a {
+    border: none;
+    font-size: 15px;
+    color: white;
+    cursor: pointer;
+    background: none;
+    margin-right: 10px;
+}
+
+.preview-options a:hover {
+    color: #37084d;
+}
+
+.actions a {
+    padding: 6px 12px;
+    font-size: 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.actions button {
+    margin-left: 5px;
+    padding: 6px 12px;
+    font-size: 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.share {
+    background: white;
+    color: black;
+}
+
+.share:hover {
+    color: rgb(57, 3, 74);
+    background-color: rgb(126, 126, 75);
+}
+
+.upgrade {
+    background: orange;
+    color: white;
+}
+
+.upgrade:hover {
+    background-color: rgb(25, 25, 55);
+}
+
+.done {
+    background: #8D20F9;
+    color: white;
+}
+
+.done:hover {
+    font-weight: 600;
+
+}
+.done-content {
+    max-width: 500px;
+    width: 100%;
+    display: none;
+    background: rgba(9, 8, 8, 0.7);
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100%;
+    padding: 20px 50px;
+}
+
+
+.done-content h2 {
+    margin-bottom: 20px;
+}
+
+.btn-quality {
+    border: 1px solid white;
+    color: white;
+    padding: 8px 15px;
+    width: 70%;
+    text-align: left;
+}
+
+.done-buttons a {
+    width: 100%;
+}
+
+.btn-remove {
+    background-color: #FFEACA;
+    padding: 13px 18px;
+    font-weight: 500;
+    border-radius: 25px;
+}
+
+.btn-remove i {
+    color: white;
+    background-color: #E0A602;
+    padding: 3px 5px;
+    margin-right: 5px;
+    border-radius: 3px;
+}
+
+.btn-remove:hover {
+    border: 1px solid #7d14ae;
+}
+
+.btn-export {
+    background-color: #8114E8;
+    padding: 13px 18px;
+    color: white;
+}
+
+.btn-export:hover {
+    background-color: #E0A602;
+}
+
+.close {
+    color: white;
+    position: absolute;
+    top: 20px;
+    right: 40px;
+}
+.play {
+    margin-top: 30px;
+    margin-left: 40px;
+}
+
+.play a {
+    margin-right: 350px;
+}
+
+.play-buttons i {
+    margin-right: 10px;
+    font-size: 20px;
+}
+
+.play span {
+    margin-left: 10px;
+}
+
+.rular {
+    margin-top: 20px;
+}
+
+.add-media p {
+    text-align: center;
+    margin-top: 20px;
+    background: #292B31;
+    padding: 20px 0;
+    margin-left: 40px;
+    border-radius: 10px;
+}

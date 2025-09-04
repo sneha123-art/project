@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>online video editor</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css">
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/brands.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/fontawesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/regular.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/solid.min.css">
+
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <img src="./image/logo.png" alt="">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                        <li class="nav-item mx-4">
+                            <a class="nav-link active navlink text-light" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item mx-4">
+                            <div class="dropdown">
+                                <a class="btn  dropdown-toggle text-light" href="#" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                    Tools
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="./blog1.html">Blog1</a></li>
+                                    <li><a class="dropdown-item" href="./blog2.html">Blog2</a></li>
+                                    <li><a class="dropdown-item" href="./blog3.html">Blog3</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="nav-item mx-4">
+                            <a class="nav-link navlink text-light" href="./pricing.html">Pricing</a>
+                        </li>
+                        <li class="nav-item mx-4">
+                            <a class="nav-link navlink text-light" href="./work.html">How its wokrs</a>
+                        </li>
+                    </ul>
+                    <div class="buttons">
+                        <a href="#" class="btn btn-download">Download</a>
+                        <a href="./signup.html" class="btn btn-outline-light  btn-signup" id="sign">Sign Up</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <div class="login">
+            <div class="container">
+                <div class="login-content">
+                    <h1>Create your <span>Free</span>Account</h1>
+                    <a href="#" class="btn cmn-btn"><i class="fa-brands fa-google"></i> Login with
+                        Google</a>
+                    <p class="or">OR</p>
+                    <form>
+                        <input type="text" placeholder="Name">
+                        <p id="nameError" class="error"></p>
+                        <input type="email" placeholder="Email" id="email" autocomplete="off"><i
+                            class="fa-solid fa-envelope"></i>
+                        <p id="emailError" class="error"></p>
+                    </form>
+                    <a href="./signup1.html" class="btn btn-ctn">Continue</a>
+                    <hr>
+                    <p class="para">Don't have an account?<a href="./login.html"> Login ></a></p>
+                    <p class="para1">Try <a href="./index.html" class="text-light">Clipo.ai</a> the new-to-video editor
+                    </p>
+                    <span class="close"><i class="fa-solid fa-xmark"></i></span>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="banner section-padding">
+            <div class="container">
+                <div class="banner-content d-flex justify-content-between">
+                    <div class="left">
+                        <h1 class="text-light">AI Video Editor</h1>
+                        <p class="text-light">You can now save yourself hours worth of video editing time.
+                            With advanced AI editing software, you can simply upload your
+                            unedited footage, choose an editing style, and sit back while AI
+                            handles the rest. Watch as AI automatically adds custom B-roll,
+                            sounds effects, transitions, zooms and more to your video.</p>
+                        <a href="./dashboard.html" class="btn btn-download">Get Started</a>
+                    </div>
+                    <div class="right">
+                        <figure class="img1">
+                            <img src="./image/banner-img2.png" alt="" class="img-fluid">
+                        </figure>
+                        <figure class="img2">
+                            <img src="./image/banner-img1.png" alt="" class="img-fluid">
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="platform section-padding">
+            <div class="container">
+                <div class="upper-part">
+                    <div class="upper-content">
+                        <h2 class="text-light text-center">Everything you need all in a <span>simple platform</span>
+                        </h2>
+                    </div>
+                    <div class="platform-row">
+                        <div class="row">
+                            <div class="col-sm-12 col-md-4 col-lg-4">
+                                <div class="box">
+                                    <div class="image1">
+                                        <figure>
+                                            <img src="./image/platform1.png" alt="" class="img-fluid">
+                                        </figure>
+                                        <div class="overlay">
+                                            <h4>editing</h4>
+                                            <p>edit your video and tell your story</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-sm-12 col-md-4 col-lg-4">
+                                <div class="box">
+                                    <div class="image2">
+                                        <figure>
+                                            <img src="./image/platform2.png" alt="" class="img-fluid">
+                                        </figure>
+                                        <div class="overlay">
+                                            <h4>editing</h4>
+                                            <p>edit your video and tell your story</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-sm-12 col-md-4 col-lg-4">
+                                <div class="box">
+                                    <div class="image3">
+                                        <figure>
+                                            <img src="./image/platform3.png" alt="" class="img-fluid">
+                                        </figure>
+                                        <div class="overlay">
+                                            <h4>editing</h4>
+                                            <p>edit your video and tell your story</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="para1 text-light text-center">With Prism Edit, you don't need to spend hours stitching
+                        clips, adding effects,
+                        or syncing sound. Our advanced AI editing engine takes care of it all, so you
+                        can focus on what matters most: creating.</p>
+                </div>
+            </div>
+        </section>
+        <section class="editor section-padding">
+            <div class="container">
+                <h2>Best video editor <span>online</span></h2>
+                <div class="part1 d-flex justify-content-between" data-aos="fade-right" data-aos-duration="2000">
+                    <div class="editor-left text-light">
+                        <h3>AI tools to boost productivity</h3>
+                        <p>Generate video scripts from text prompt and add
+                            human-sounding voiceovers to your videos with
+                            automated text-to-voice.</p>
+                        <a href="./text.html" class=" btn-create">Create Now</a>
+                    </div>
+                    <div class="right-img">
+                        <figure>
+                            <img src="./image/editor1.png" alt="" class="img-fluid">
+                        </figure>
+                    </div>
+                </div>
+                <div class="part2 d-flex justify-content-between" data-aos="fade-left" data-aos-duration="2000">
+                    <div class="left-part2">
+                        <h3>Free AI video editor</h3>
+                        <figure>
+                            <img src="./image/editor3.png" alt="" class="img-fluid">
+                        </figure>
+                        <a href="./dashboard1.html" class=" btn-create">Create Now</a>
+                    </div>
+                    <div class="right-part2">
+                        <figure>
+                            <img src="./image/editor2.png" alt="" class="img-fluid">
+                        </figure>
+                    </div>
+                </div>
+                <div class="part3" data-aos="fade-up" data-aos-duration="2000">
+                    <div class="part3-content">
+                        <h2>Easy online video editing with AI</h2>
+                        <p>Trim . Crop . Transitions . Text . Stickers</p>
+                    </div>
+                </div>
+                <div class="part4">
+                    <div class="row">
+                        <div class="col-sm-12 col-md-6 col-lg-6" data-aos="flip-left" data-aos-duration="2000">
+                            <div class="part4-left">
+                                <h3>Record a voiceover for your video or convert text to speech</h3>
+                                <figure>
+                                    <img src="./image/audio.png" alt="" class="img-fluid">
+                                </figure>
+                                <p>Trim . Fade-in & out . Loop . Voiceover</p>
+                            </div>
+                        </div>
+                        <div class="col-sm-12 col-md-6 col-lg-6" data-aos="flip-left" data-aos-duration="2000">
+                            <div class="part4-right">
+                                <h3>Add your team and collaborate on your video</h3>
+                                <figure>
+                                    <img src="./image/team.png" alt="" class="img-fluid">
+                                </figure>
+                                <a href="./audio.html" class="btn-start">Start Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- -steps---------- -->
+        <section class="step section-padding">
+            <div class="container">
+                <div class="step-content">
+                    <h2>How to use AI Edit in <span>three steps</span></h2>
+                    <div class="edit-step row">
+                        <div class="col-sm-12 col-md-4 col-lg-4" data-aos="flip-up" data-aos-duration="2000">
+                            <figure>
+                                <img src="./image/aiedit.png" alt="" class="img-fluid">
+                            </figure>
+                            <h3 class="step-title">Upload your clip</h3>
+                            <p class="text-light para2">Open up Clipo.ai and click on “Upload a
+                                video” to import your footage. Once uploaded,
+                                there is a suite of AI-powered tools designed
+                                to enhance your videos.</p>
+                        </div>
+                        <div class="col-sm-12 col-md-4 col-lg-4" data-aos="flip-up" data-aos-duration="2000">
+                            <figure>
+                                <img src="./image/edit.png" alt="" class="img-fluid">
+                            </figure>
+                            <h3 class="step-title">Choose your editing style</h3>
+                            <p class="text-light para2">Select from a range of preset editing styles.
+                                Then, watch as AI adds subtitles, adjusts visuals,
+                                and generates music to instantly create polished
+                                content that fits your style.</p>
+                        </div>
+                        <div class="col-sm-12 col-md-4 col-lg-4" data-aos="flip-up" data-aos-duration="2000">
+                            <figure>
+                                <img src="./image/share.png" alt="" class="img-fluid">
+                            </figure>
+                            <h3 class="step-title">Download and share</h3>
+                            <p class="text-light para2">Once your video is ready, download your footage using any file
+                                format that suits your
+                                needs. Then, share your content across platforms like Instagram and YouTube to connect
+                                with viewers.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- ------blog----------- -->
+                <div class="blog-content section-padding">
+                    <h2>More from Clipo.ai <span>Blog</span></h2>
+                    <div class="blog-part row">
+                        <div class="col-sm-12 col-md-4 col-lg-4" data-aos="flip-left" data-aos-duration="2000">
+                            <figure>
+                                <img src="./image/blog1.png" alt="" class="img-fluid">
+                            </figure>
+                            <h3 class="blog-title">15 surprising facts about AI for content creators</h3>
+                            <p class="para3">Discover what AI models are and how they work. Learn which tools and best
+                                practices
+                                content creators use to make short-form social media videos.</p>
+                        </div>
+                        <div class="col-sm-12 col-md-4 col-lg-4" data-aos="flip-left" data-aos-duration="2000">
+                            <figure>
+                                <img src="./image/blog2.png" alt="" class="img-fluid">
+                            </figure>
+                            <h3 class="blog-title">TBT: Meaning and 5 inspiring post Ideas </h3>
+                            <p class="para3">Improve your Instagram grid layout with creative ideas and tips to make
+                                your profile
+                                stand out. Discover top tips for creating an aesthetic on this platform.</p>
+                        </div>
+                        <div class="col-sm-12 col-md-4 col-lg-4" data-aos="flip-left" data-aos-duration="2000">
+                            <figure>
+                                <img src="./image/blog3.png" alt="" class="img-fluid">
+                            </figure>
+                            <h3 class="blog-title">What's Conversstional AI? FullGuide for Creators</h3>
+                            <p class="para3">Learn how to make a commercial for social media. Discover best practices
+                                for creating
+                                engaging video ads that boost brand awareness and conversions.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- -----FAQ---------- -->
+        <section class="faq section-padding">
+            <div class="container">
+                <div class="faq-part">
+                    <h2 class="faq-title">Frequently asked <span>questions</span></h2>
+                    <div class="accordian text-light">
+                        <div class="accordian-header d-flex justify-content-between">
+                            <p>What video files work best in Clipo.ai' online video editor?</p>
+                            <span class="show"><i class="fa-solid fa-plus"></i></span>
+                        </div>
+                        <div class="accordian-body">
+                            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Perspiciatis maiores veniam
+                            quibusdam facilis at praesentium nulla saepe qui aut quaerat!
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Ab unde beatae voluptatibus natus
+                            incidunt eum ut repudiandae obcaecati culpa accusantium?
+                        </div>
+                        <hr>
+                        <div class="accordian-header d-flex justify-content-between">
+                            <p>Do Captions videos have a watermark?</p>
+                            <span class="show"><i class="fa-solid fa-plus"></i></span>
+                        </div>
+                        <div class="accordian-body">
+                            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Perspiciatis maiores veniam
+                            quibusdam facilis at praesentium nulla saepe qui aut quaerat!
+                            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Pariatur nisi esse suscipit
+                            ducimus. Aut placeat labore quod ducimus nobis!
+                        </div>
+                        <hr>
+                        <div class="accordian-header d-flex justify-content-between">
+                            <p>What devices and browsers does the clipo.ai video editor work on?</p>
+                            <span class="show"><i class="fa-solid fa-plus"></i></span>
+                        </div>
+                        <div class="accordian-body">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. A optio tempora unde perferendis
+                            magni qui est voluptates? Maiores ratione eaque a fugit nostrum aliquid fuga amet ipsam,
+                            obcaecati vitae consectetur, quibusdam eligendi nulla mollitia nihil nobis, unde reiciendis
+                            reprehenderit minima natus id similique nisi? Error rem aspernatur recusandae esse quidem?
+                        </div>
+                        <hr>
+                        <div class="accordian-header d-flex justify-content-between">
+                            <p>Is Clipo.ai easy to use?</p>
+                            <span class="show"><i class="fa-solid fa-plus"></i></span>
+                        </div>
+                        <div class="accordian-body">
+                            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Perspiciatis maiores veniam
+                            quibusdam facilis at praesentium nulla saepe qui aut quaerat!
+                        </div>
+                        <hr>
+                        <div class="accordian-header d-flex justify-content-between">
+                            <p>How long can my video be when uploading to Clipo.ai?</p>
+                            <span class="show"><i class="fa-solid fa-plus"></i></span>
+                        </div>
+                        <div class="accordian-body">
+                            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Est, temporibus, id, minima
+                            quisquam praesentium qui quia expedita velit sed aut consequuntur. Dolorem, fugit dolor
+                            dicta vero dolore dolorum error quam.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- --------pricing------- -->
+        <section class="pricing section-padding">
+            <div class="container">
+                <div class="pricing-content text-center">
+                    <figure>
+                        <img src="./image/Vector.png" alt="" class="img-fluid">
+                    </figure>
+                    <a href="#" class="link">clipo.ai</a>
+                    <h2>Get Started With Clipo.ai Today</h2>
+                    <p>Bring AI-powered efficiency and simplicity to your everyday editing.</p>
+                    <a href="./pricing.html" class="btn text-light btn-price">See Pricing Plans</a>
+                    <a href="./image.html" class="btn btn-outline-light">Get Started for Free</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-12 col-md-6 col-lg-6">
+                    <div class="first-footer">
+                        <figure>
+                            <img src="./image/logo.png" alt="" class="img-fluid">
+                        </figure>
+                        <p class="text-light">With Clipo AI, just upload your video — and let our powerful AI trim, cut,
+                            and highlight the
+                            best moments in seconds.</p>
+                        <p class="text-light follow">Follow Us</p>
+                        <ul class="d-flex">
+                            <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+                            <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                            <li><a href="#"><i class="fa-brands fa-x-twitter"></i></a></li>
+                            <li><a href="#"><i class="fa-brands fa-youtube"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-sm-12 col-md-6 col-lg-6">
+                    <div class="row">
+                        <div class="col-sm-12 col-md-4 col-lg-4">
+                            <div class="cmn-list">
+                                <h3 class="footer-heading">Company</h3>
+                                <li><a href="#">About Us</a></li>
+                                <li><a href="#">Careers</a></li>
+                                <li><a href="#">Help Center</a></li>
+                                <li><a href="#">Mirage</a></li>
+                            </div>
+                        </div>
+                        <div class="col-sm-12 col-md-4 col-lg-4">
+                            <div class="cmn-list">
+                                <h3 class="footer-heading">Resources</h3>
+                                <li><a href="#">Blog</a></li>
+                                <li><a href="#">Partners</a></li>
+                                <li><a href="#">Press </a></li>
+                                <li><a href="#">Inquiries</a></li>
+                                <li><a href="#">Contact</a></li>
+                                <li><a href="#">Affiliate</a></li>
+                            </div>
+                        </div>
+                        <div class="col-sm-12 col-md-4 col-lg-4">
+                            <div class="cmn-list">
+                                <h3 class="footer-heading">Tools</h3>
+                                <li><a href="#">One Tap AI Edit</a></li>
+                                <li><a href="#">Online Video Editor</a></li>
+                                <li><a href="#">Add Subtitles</a></li>
+                                <li><a href="#">Video Translator</a></li>
+                                <li><a href="#">AI Eye Contact</a></li>
+                                <li><a href="#">API</a></li>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+    <!-- popper js -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <!-- bootstrap cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.min.js"
+        integrity="sha384-7qAoOXltbVP82dhxHAUje59V5r2YsVfBafyUDxEdApLPmcdhBPg1DKg1ERo0BZlK"
+        crossorigin="anonymous"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="./js/style.js"></script>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>
